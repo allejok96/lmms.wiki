@@ -55,7 +55,6 @@ ControllerView.cpp|![bild](https://user-images.githubusercontent.com/7693838/161
 LfoControllerDialog.cpp|![bild](https://user-images.githubusercontent.com/7693838/161787756-631a99ac-2159-4d5f-874f-2fb57bd4b11d.png)
 PeakControllerDialog.cpp|![bild](https://user-images.githubusercontent.com/7693838/161787796-f6754d43-d813-4cd5-9c03-c9965159a513.png)
 
-
 # Dialogs (separate window)
 
 |||
@@ -68,7 +67,6 @@ ExportProjectDialog.cpp | ![bild](https://user-images.githubusercontent.com/7693
 FileDialog.cpp | Open/export
 VersionedSaveDialog.cpp | For saving project files
 RenameDialog.cpp | ![bild](https://user-images.githubusercontent.com/7693838/161779813-d31589bc-718c-4d88-ab8e-6d68ebc75bec.png)
-
 
 # Editors (`Editor`)
 
@@ -84,7 +82,6 @@ SongEditor.cpp|![bild](https://user-images.githubusercontent.com/7693838/1617874
 StepRecorderWidget.cpp|![bild](https://user-images.githubusercontent.com/7693838/161787483-c7fd9944-dcdb-4dc6-bb70-ba47e7205aaa.png) The red stuff drawn on top of Piano Roll
 TimeLineWidget.cpp|![bild](https://user-images.githubusercontent.com/7693838/161787455-052b9d41-ebda-4149-943c-4453155f033c.png)
 
-
 # Effects
 
 |||
@@ -93,7 +90,6 @@ EffectControlDialog.cpp|![bild](https://user-images.githubusercontent.com/769383
 EffectView.cpp|![bild](https://user-images.githubusercontent.com/7693838/161787204-0a6620c0-47fc-4c0a-960d-0dce113cab22.png)
 EffectRackView.cpp|![bild](https://user-images.githubusercontent.com/7693838/161787216-739db4bc-0627-4af4-bff1-31d0f996ab29.png)
 LadspaControlView.cpp|![bild](https://user-images.githubusercontent.com/7693838/161787231-46253c80-e81b-41c8-a609-9d1d46317c18.png)
-
 
 # Instrument (`InstrumentTrackWindow`)
 
@@ -106,10 +102,13 @@ InstrumentMidiIOView.cpp|![bild](https://user-images.githubusercontent.com/76938
 InstrumentMiscView.cpp|![bild](https://user-images.githubusercontent.com/7693838/161787041-8eaa4535-991d-4920-8953-055d5976178f.png)
 InstrumentSoundShapingView.cpp|![bild](https://user-images.githubusercontent.com/7693838/161787051-4a459dbb-2408-45e0-a07a-1bdee98b5131.png)
 InstrumentTrackWindow.cpp|![bild](https://user-images.githubusercontent.com/7693838/161786971-ab95f1f0-b90c-46e3-a311-103f2f9d8125.png)
-MidiCCRackView.cpp|![bild](https://user-images.githubusercontent.com/7693838/161786994-3eb58523-6bd6-47c8-8974-dece10e18719.png)
-MidiPortMenu.cpp|![bild](https://user-images.githubusercontent.com/7693838/161787085-ad27cfc8-17f3-4b22-90a7-9de5e4e9782e.png) Hard to place, used both by `TrackOperationsWidget` and `InstrumentMidiIOView`
 PianoView.cpp|![bild](https://user-images.githubusercontent.com/7693838/161786982-ee4d1ef9-8380-4ea5-8e1f-521071df6e3b.png)
 
+# Midi
+|||
+|-|-|
+MidiCCRackView.cpp|![bild](https://user-images.githubusercontent.com/7693838/161786994-3eb58523-6bd6-47c8-8974-dece10e18719.png)
+MidiPortMenu.cpp|![bild](https://user-images.githubusercontent.com/7693838/161787085-ad27cfc8-17f3-4b22-90a7-9de5e4e9782e.png) Used both by `TrackOperationsWidget` and `InstrumentMidiIOView`
 
 # Mixer
 
@@ -156,7 +155,7 @@ TrackView.cpp | Base class
 |-|-|
 MicrotunerConfig.cpp|![bild](https://user-images.githubusercontent.com/7693838/161787575-71a0c14a-3c44-4eeb-9079-908ae79ba52a.png)
 ProjectNotes.cpp|![bild](https://user-images.githubusercontent.com/7693838/161787584-302871b5-177a-4965-b8b2-babd1dc69b5b.png)
-SampleTrackWindow.cpp|![bild](https://user-images.githubusercontent.com/7693838/161787590-65d5b505-93b4-42b7-ba23-7f56e2ac98ea.png)
+SampleTrackWindow.cpp|![bild](https://user-images.githubusercontent.com/7693838/161787590-65d5b505-93b4-42b7-ba23-7f56e2ac98ea.png) very similar to `InstrumentTrackWindow`
 ToolPluginView.cpp|Used by plugins found in the Tool menu
 
 
