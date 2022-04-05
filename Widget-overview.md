@@ -68,7 +68,7 @@ FileDialog.cpp | Open/export
 VersionedSaveDialog.cpp | For saving project files
 RenameDialog.cpp | ![bild](https://user-images.githubusercontent.com/7693838/161779813-d31589bc-718c-4d88-ab8e-6d68ebc75bec.png)
 
-# Editors (`Editor`)
+# Editors
 
 |||
 |-|-|
@@ -77,6 +77,7 @@ Editor.cpp|Base class that provides a toolbar and playback control
 PatternEditor.cpp|![bild](https://user-images.githubusercontent.com/7693838/161787409-8857728b-a31d-4b14-95bb-aa4ae5cb5e34.png)
 PianoRoll.cpp|![bild](https://user-images.githubusercontent.com/7693838/161787426-e0831299-cdd8-4f72-aaf7-ac4226558d19.png)
 PositionLine.cpp|![bild](https://user-images.githubusercontent.com/7693838/161787464-a0834ab2-cc97-4edd-8fc2-46a206c87a86.png)
+ProjectNotes.cpp|![bild](https://user-images.githubusercontent.com/7693838/161787584-302871b5-177a-4965-b8b2-babd1dc69b5b.png) not an `Editor` but still and "editor"
 Rubberband.cpp|![bild](https://user-images.githubusercontent.com/7693838/161787473-f3d67e6c-fe95-4dee-b9f1-a36ddf5d85b5.png)
 SongEditor.cpp|![bild](https://user-images.githubusercontent.com/7693838/161787441-40b23b9e-e524-48d5-9408-b113c2109e2a.png)
 StepRecorderWidget.cpp|![bild](https://user-images.githubusercontent.com/7693838/161787483-c7fd9944-dcdb-4dc6-bb70-ba47e7205aaa.png) The red stuff drawn on top of Piano Roll
@@ -126,7 +127,7 @@ SendButtonIndicator.cpp|![bild](https://user-images.githubusercontent.com/769383
 AudioDeviceSetupWidget.cpp | ![bild](https://user-images.githubusercontent.com/7693838/161780136-52ee7ace-745b-47da-b9d6-b45ab90dcd1b.png)
 AudioAlsaSetupWidget.cpp | ![bild](https://user-images.githubusercontent.com/7693838/161780164-bf206414-7cd2-40b1-82bc-9d4978982ad7.png)
 MidiSetupWidget.cpp | ![bild](https://user-images.githubusercontent.com/7693838/161780351-55238e58-ec65-4c4f-b0c0-e35ad1075cf0.png)
-SetupDialog.cpp | ![bild](https://user-images.githubusercontent.com/7693838/161780127-e7f1f51e-d12b-4972-b6b8-f2f61ed6529f.png)
+SetupDialog.cpp | ![bild](https://user-images.githubusercontent.com/7693838/161780127-e7f1f51e-d12b-4972-b6b8-f2f61ed6529f.png) exception, it's a Dialog
 
 # Tracks and Clips (`TrackContainerView`)
 
@@ -154,7 +155,6 @@ TrackView.cpp | Base class
 |||
 |-|-|
 MicrotunerConfig.cpp|![bild](https://user-images.githubusercontent.com/7693838/161787575-71a0c14a-3c44-4eeb-9079-908ae79ba52a.png)
-ProjectNotes.cpp|![bild](https://user-images.githubusercontent.com/7693838/161787584-302871b5-177a-4965-b8b2-babd1dc69b5b.png)
 SampleTrackWindow.cpp|![bild](https://user-images.githubusercontent.com/7693838/161787590-65d5b505-93b4-42b7-ba23-7f56e2ac98ea.png) very similar to `InstrumentTrackWindow`
 ToolPluginView.cpp|Used by plugins found in the Tool menu
 
