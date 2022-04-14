@@ -19,6 +19,7 @@ LcdSpinBox.cpp | ![bild](https://user-images.githubusercontent.com/7693838/16178
 LcdWidget.cpp | ![bild](https://user-images.githubusercontent.com/7693838/161780763-dedb17b4-ba97-42f8-ab76-6a0a2478352a.png) Does not support interaction
 LeftRightNav.cpp |![bild](https://user-images.githubusercontent.com/7693838/161784524-340cf45e-9129-4b06-abf7-5f6f5e005f28.png) Used in instrument window
 MeterDialog.cpp | ![bild](https://user-images.githubusercontent.com/7693838/161784550-581d311a-393d-4744-b562-5ab2622ac510.png) ![bild](https://user-images.githubusercontent.com/7693838/161784560-72f48a24-992e-49a9-aa7a-ae8325c81996.png)  Same widget, two looks
+MixerLineLcdSpinBox.cpp|![bild](https://user-images.githubusercontent.com/7693838/163461107-170fdb84-1dc6-4829-bbe2-4577f87cfab4.png) Used in SampleTrackWindow and InstrumentTrackWindow
 NStateButton.cpp |![bild](https://user-images.githubusercontent.com/7693838/161784605-d8e333c1-c271-420f-9394-59a4013fd9b3.png) Alternates between   icons when clicked
 Oscilloscope.cpp|![bild](https://user-images.githubusercontent.com/7693838/161785013-3b860852-8c24-4d11-a325-d48ff532768f.png)
 PixmapButton.cpp | ![bild](https://user-images.githubusercontent.com/7693838/161780494-0111bf9a-2db1-47f2-9486-4e9764036266.png)
@@ -116,8 +117,7 @@ MidiPortMenu.cpp|![bild](https://user-images.githubusercontent.com/7693838/16178
 |||
 |-|-|
 MixerView.cpp|![bild](https://user-images.githubusercontent.com/7693838/161787273-0dac948b-3253-4e29-b8fa-8f1d0e853e6a.png)
-MixerLine.cpp|![bild](https://user-images.githubusercontent.com/7693838/161787302-798c7591-46fc-4876-978e-9787e1a1bfc2.png)
-MixerLineLcdSpinBox.cpp|![bild](https://user-images.githubusercontent.com/7693838/161787294-49fee047-d0ac-4725-8ec4-758f6578737e.png) Based on `LcdSpinBox`
+MixerLine.cpp|![mixerline](https://user-images.githubusercontent.com/7693838/161787294-49fee047-d0ac-4725-8ec4-758f6578737e.png)
 SendButtonIndicator.cpp|![bild](https://user-images.githubusercontent.com/7693838/161787285-a07438c4-dd5d-4915-8a48-6658227b2f74.png)
 
 # Settings
